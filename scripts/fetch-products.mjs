@@ -21,6 +21,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GUIDES } from '../src/config/guides.js';
+import { generateMock } from './generate-mock.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -49,12 +50,14 @@ const RESOURCES = [
 ];
 
 if (!CLIENT_ID || !CLIENT_SECRET || !PARTNER_TAG) {
-  console.error(
-    '\n[fetch-products] Missing Amazon Creators API config.\n' +
-      'Set AMAZON_CLIENT_ID, AMAZON_CLIENT_SECRET and AMAZON_PARTNER_TAG in .env ' +
-      '(copy .env.example), or run `npm run mock` to generate placeholder data.\n'
+  console.warn(
+    '\n[fetch-products] Missing Amazon Creators API config ' +
+      '(AMAZON_CLIENT_ID, AMAZON_CLIENT_SECRET, AMAZON_PARTNER_TAG).\n' +
+      'Falling back to PLACEHOLDER data so the build can complete.\n' +
+      'Add those env vars (locally in .env, or in your host\'s build settings) for real products.\n'
   );
-  process.exit(1);
+  generateMock();
+  process.exit(0);
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -205,8 +208,13 @@ async function main() {
     await getToken();
     console.log('[fetch-products] OAuth token acquired ✓\n');
   } catch (err) {
-    console.error(`[fetch-products] Could not authenticate: ${err.message}`);
-    process.exit(1);
+    console.warn(
+      `[fetch-products] Could not authenticate: ${err.message}\n` +
+        'Falling back to PLACEHOLDER data so the build can complete. ' +
+        'Check your AMAZON_* credentials for real products.\n'
+    );
+    generateMock();
+    process.exit(0);
   }
 
   let ok = 0;
