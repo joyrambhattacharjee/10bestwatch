@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site.js';
+import { GUIDES, guidesByCategory } from '../config/guides.js';
+
+const grouped = guidesByCategory();
+const anchor = (c) => c.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: SITE.url,
+  description: SITE.description,
+};
+---
+<BaseLayout title={null} description={SITE.description} jsonLd={jsonLd}>
+  <section class="hero" slot="hero">
+    <div class="container">
+      <span class="eyebrow">10 Best Watch Guides</span>
+      <h1>{SITE.tagline}</h1>
+      <p>Expert rankings of the best watches — updated for {new Date().toLocaleString('en-US', { month: 'long', year: 'numeric' })}. Compare top picks and shop in one click.</p>
+    </div>
+  </section>
+
+  <p class="disclosure">{SITE.disclosure}</p>
+
+  <div id="shop"></div>
+  {grouped.map(([category, items]) => (
+    <section class="section" id={anchor(category)}>
+      <h2 class="section-title">{category} <span class="count">· {items.length} guides</span></h2>
+      <div class="guide-grid">
+        {items.map((g) => (
+          <a class="guide-chip" href={`/${g.slug}`}>
+            <span>{g.title}</span>
+            <span class="arrow">→</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</BaseLayout>

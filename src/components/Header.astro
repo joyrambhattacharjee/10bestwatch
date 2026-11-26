@@ -1,0 +1,18 @@
+---
+import { SITE } from '../config/site.js';
+import { CATEGORY_ORDER } from '../config/guides.js';
+const nav = CATEGORY_ORDER.slice(0, 4);
+---
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="/">
+      <span class="ten">10</span><span>Best</span><span class="dot">.Watch</span>
+    </a>
+    <nav class="nav" aria-label="Categories">
+      <a href="/#shop">All Guides</a>
+      {nav.map((c) => (
+        <a href={`/#${c.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>{c.replace('Shop by ', '')}</a>
+      ))}
+    </nav>
+  </div>
+</header>

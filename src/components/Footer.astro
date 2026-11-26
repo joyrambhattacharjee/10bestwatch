@@ -1,0 +1,30 @@
+---
+import { SITE } from '../config/site.js';
+import { GUIDES } from '../config/guides.js';
+const popular = GUIDES.slice(0, 6);
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brandline">{SITE.name}</div>
+        <p>{SITE.description}</p>
+        <p style="margin-top:12px;font-size:.84rem;color:#9fb0c3">{SITE.disclosure}</p>
+      </div>
+      <div>
+        <h4>Popular Guides</h4>
+        {popular.map((g) => <a href={`/${g.slug}`}>{g.title}</a>)}
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="/contact">Contact</a>
+        <a href="/disclaimer">Disclaimer</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms &amp; Conditions</a>
+      </div>
+    </div>
+    <div class="legal">
+      &copy; {SITE.year} {SITE.name}. All rights reserved. {SITE.name} is a participant in the Amazon Services LLC Associates Program.
+    </div>
+  </div>
+</footer>

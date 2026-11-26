@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site.js';
+---
+<BaseLayout title="Privacy Policy" description={`Privacy policy for ${SITE.name}.`}>
+  <article class="prose">
+    <h1>Privacy Policy</h1>
+    <p>Last updated: {new Date().toLocaleString('en-US', { month: 'long', year: 'numeric' })}</p>
+    <p>{SITE.name} (“we”, “us”) respects your privacy. This policy explains what information is collected when you visit {SITE.url}.</p>
+    <h2>Information we collect</h2>
+    <p>We do not ask you to create an account or submit personal information to browse this site. Like most websites, our hosting provider may automatically log standard technical data such as your IP address, browser type, and pages visited for security and analytics.</p>
+    <h2>Cookies &amp; affiliate links</h2>
+    <p>When you click a link to Amazon, Amazon may set cookies to track that the visit originated from us so that qualifying purchases are attributed to our Associates account. Your activity on Amazon is governed by <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=468496" rel="nofollow noopener" target="_blank">Amazon’s Privacy Notice</a>, not ours.</p>
+    <h2>Third-party services</h2>
+    <p>We may use privacy-friendly analytics to understand aggregate traffic. We do not sell your personal information.</p>
+    <h2>Your choices</h2>
+    <p>You can block or delete cookies in your browser settings. Doing so will not prevent you from reading our guides.</p>
+    <p>Questions about this policy? <a href="/contact">Contact us</a>.</p>
+  </article>
+</BaseLayout>

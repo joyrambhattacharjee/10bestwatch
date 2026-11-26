@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site.js';
+---
+<BaseLayout title="Terms & Conditions" description={`Terms and conditions for ${SITE.name}.`}>
+  <article class="prose">
+    <h1>Terms &amp; Conditions</h1>
+    <p>Last updated: {new Date().toLocaleString('en-US', { month: 'long', year: 'numeric' })}</p>
+    <p>By using {SITE.url} you agree to these terms. If you do not agree, please do not use the site.</p>
+    <h2>Use of content</h2>
+    <p>All content is provided for general informational purposes only. Rankings and scores are editorial opinions and may not reflect your individual needs. We are not liable for any decision you make based on information found here.</p>
+    <h2>Affiliate relationship</h2>
+    <p>{SITE.disclosure} See our <a href="/disclaimer">Affiliate Disclaimer</a> for details.</p>
+    <h2>External links</h2>
+    <p>We link to Amazon and may link to other third-party sites. We are not responsible for the content, policies, or practices of any third-party site.</p>
+    <h2>Changes</h2>
+    <p>We may update these terms at any time. Continued use of the site constitutes acceptance of the current terms.</p>
+    <p>Questions? <a href="/contact">Contact us</a>.</p>
+  </article>
+</BaseLayout>

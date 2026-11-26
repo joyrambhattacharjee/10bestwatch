@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site.js';
+---
+<BaseLayout title="Affiliate Disclaimer" description={`Affiliate disclosure for ${SITE.name}.`}>
+  <article class="prose">
+    <h1>Affiliate Disclaimer</h1>
+    <p><strong>{SITE.disclosure}</strong></p>
+    <p>{SITE.name} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. When you click a “View on Amazon” link and make a purchase, we may receive a small commission at no additional cost to you.</p>
+    <h2>Our rankings</h2>
+    <p>The rankings, scores, and “Best Choice” / “Best Value” labels on this site are editorial opinions generated to help you compare options quickly. They do not constitute professional, financial, or safety advice. Product details, availability, and prices shown on Amazon can change at any time; always confirm the current information on the Amazon product page before buying.</p>
+    <h2>No guarantee</h2>
+    <p>We work to keep listings accurate and current, but we make no warranty as to completeness or reliability. You purchase products at your own discretion. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    <p>Questions? <a href="/contact">Contact us</a>.</p>
+  </article>
+</BaseLayout>

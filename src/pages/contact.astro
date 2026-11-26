@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site.js';
+---
+<BaseLayout title="Contact" description={`Get in touch with ${SITE.name}.`}>
+  <article class="prose">
+    <h1>Contact</h1>
+    <p>We’d love to hear from you — questions, corrections, or suggestions for watch guides you’d like to see.</p>
+    <p>Email us at <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
+    <p>We read every message and typically reply within a few business days.</p>
+  </article>
+</BaseLayout>

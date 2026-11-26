@@ -1,0 +1,19 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# generated product data (re-fetched from Amazon on each build; must not be cached >24h)
+src/data/products/*.json
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs / os
+npm-debug.log*
+.DS_Store
+Thumbs.db

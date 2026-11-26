@@ -1,0 +1,21 @@
+{
+  "name": "10best-watch",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "10Best.Watch — a watches-focused Amazon-affiliate 10 Best guide site built with Astro.",
+  "scripts": {
+    "dev": "astro dev",
+    "fetch": "node scripts/fetch-products.mjs",
+    "test:auth": "node scripts/test-auth.mjs",
+    "mock": "node scripts/generate-mock.mjs",
+    "build": "node scripts/fetch-products.mjs && astro build",
+    "build:mock": "node scripts/generate-mock.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "@astrojs/sitemap": "^3.0.0"
+  }
+}

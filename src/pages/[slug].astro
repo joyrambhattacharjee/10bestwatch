@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProductCard from '../components/ProductCard.astro';
+import { SITE } from '../config/site.js';
+import { GUIDES, getGuide } from '../config/guides.js';
+import { enrich } from '../lib/scoring.js';
+
+// Load every generated product JSON file at build time.
+const dataModules = import.meta.glob('../data/products/*.json', { eager: true });
+function productsForSlug(slug) {
+  const mod = dataModules[`../data/products/${slug}.json`];
+  const arr = mod ? mod.default || mod : [];
+  return Array.isArray(arr) ? arr : [];
+}
+
+export async function getStaticPaths() {
+  return GUIDES.map((g) => ({ params: { slug: g.slug } }));
+}
+
+const { slug } = Astro.params;
+const guide = getGuide(slug);
+const products = enrich(productsForSlug(slug));
+
+const monthYear = new Date().toLocaleString('en-US', { month: 'long', year: 'numeric' });
+const heading = `10 Best ${guide.title}`;
+const description = `Our picks for the 10 best ${guide.title.toLowerCase()} — ranked and reviewed for ${monthYear}. Compare top-rated options and shop on Amazon.`;
+
+const jsonLd = products.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: heading,
+      description,
+      numberOfItems: products.length,
+      itemListElement: products.map((p) => ({
+        '@type': 'ListItem',
+        position: p.rank,
+        name: p.title,
+        url: p.url,
+        ...(p.image ? { image: p.image } : {}),
+      })),
+    }
+  : null;
+---
+<BaseLayout title={heading} description={description} jsonLd={jsonLd}>
+  <div class="guide-head">
+    <h1>{heading}</h1>
+    <p class="sub">Updated <span class="month">{monthYear}</span> · Ranked &amp; reviewed by our team</p>
+  </div>
+
+  <p class="disclosure">{SITE.disclosure}</p>
+
+  {products.length === 0 ? (
+    <p class="empty-note">
+      Product data for this guide hasn't been generated yet. Run <code>npm run fetch</code>
+      (with your Amazon keys) or <code>npm run mock</code> to populate it.
+    </p>
+  ) : (
+    <div class="product-list">
+      {products.map((p) => <ProductCard product={p} />)}
+    </div>
+  )}
+
+  <section class="section" style="margin-top:40px">
+    <h2 class="section-title">More Watch Guides</h2>
+    <div class="guide-grid">
+      {GUIDES.filter((g) => g.slug !== slug).slice(0, 8).map((g) => (
+        <a class="guide-chip" href={`/${g.slug}`}><span>{g.title}</span><span class="arrow">→</span></a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
