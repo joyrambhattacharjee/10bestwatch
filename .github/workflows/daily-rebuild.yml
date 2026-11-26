@@ -1,0 +1,30 @@
+name: Daily rebuild
+
+# Amazon's Creators/PA-API license forbids caching product data (especially
+# prices) for more than 24 hours. This triggers a fresh Cloudflare Pages build
+# once a day, which re-runs `npm run fetch` and redeploys with current data.
+
+on:
+  schedule:
+    # 07:00 UTC daily. GitHub cron is always UTC; adjust if you want another time.
+    - cron: '0 7 * * *'
+  # Allow manual runs from the Actions tab.
+  workflow_dispatch:
+
+jobs:
+  trigger-rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Cloudflare Pages deploy hook
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "${DEPLOY_HOOK_URL}" ]; then
+            echo "::error::Missing secret CLOUDFLARE_DEPLOY_HOOK. Add it in" \
+                 "Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+          echo "Triggering Cloudflare Pages deploy hook..."
+          # The URL itself is the secret; -X POST with an empty body is all the hook needs.
+          http_code=$(curl -fsS -o /dev/null -w '%{http_code}' -X POST "${DEPLOY_HOOK_URL}")
+          echo "Deploy hook responded with HTTP ${http_code}."
