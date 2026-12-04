@@ -1,0 +1,51 @@
+name: Refresh product data
+
+# Product data is committed to the repo and served statically by Cloudflare.
+# This job re-fetches it from the Amazon Creators API on a schedule and commits
+# any changes; the push triggers Cloudflare's automatic redeploy.
+#
+# Setup (optional — only needed for automatic refreshes):
+#   GitHub -> repo -> Settings -> Secrets and variables -> Actions -> add:
+#     AMAZON_CLIENT_ID, AMAZON_CLIENT_SECRET, AMAZON_PARTNER_TAG
+#   Without these secrets the job no-ops, so the site still works with whatever
+#   data is committed. (Note: the Amazon credentials live here, NOT in Cloudflare.)
+
+on:
+  schedule:
+    - cron: '0 7 * * *' # 07:00 UTC daily
+  workflow_dispatch: {} # manual "Run workflow" from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Fetch latest products
+        env:
+          AMAZON_CLIENT_ID: ${{ secrets.AMAZON_CLIENT_ID }}
+          AMAZON_CLIENT_SECRET: ${{ secrets.AMAZON_CLIENT_SECRET }}
+          AMAZON_PARTNER_TAG: ${{ secrets.AMAZON_PARTNER_TAG }}
+        run: |
+          if [ -z "$AMAZON_CLIENT_ID" ] || [ -z "$AMAZON_CLIENT_SECRET" ] || [ -z "$AMAZON_PARTNER_TAG" ]; then
+            echo "Amazon secrets not set — skipping refresh. Site keeps current committed data."
+            exit 0
+          fi
+          npm run fetch
+      - name: Commit any changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/products/*.json
+          if git diff --cached --quiet; then
+            echo "No product changes to commit."
+          else
+            git commit -m "chore: refresh product data [skip ci]"
+            git push
+          fi
