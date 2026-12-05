@@ -48,12 +48,28 @@
     "price": "$89.95"
   },
   {
+    "asin": "B07T85L1TJ",
+    "title": "Casio MTP-S120L Series | Solar Analog Watch | Stainless Steel Case | NATO Nylon Strap | Day & Date Display | 100M Water Resistant | Luminous Hands | Military Style",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/415HRde8pAL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07T85L1TJ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$111.26"
+  },
+  {
     "asin": "B0CZNS9LJF",
     "title": "Militado ML05 38mm VH Sweep-Hand Quartz Field Watch for Men | Domed Sapphire Crystal, Clear AR Coating, Super C3 Green Lume, 100M Water Resistance, Screw-Down Crown, 316L Steel Case",
     "brand": "1963 Watch",
     "image": "https://m.media-amazon.com/images/I/51in+g1d3nL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0CZNS9LJF?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$55.99"
+  },
+  {
+    "asin": "B004VR9HP2",
+    "title": "Timex Unisex Weekender 38mm Watch, Cream Dial with Olive Fabric Strap | Field-Inspired Dial with Arabic Numerals on Polished Silver-Tone Brass Case, INDIGLO Backlight & Water Resistant to 30m",
+    "brand": "Timex",
+    "image": "https://m.media-amazon.com/images/I/41fSy2N7POL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B004VR9HP2?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$53.60"
   },
   {
     "asin": "B00HYUSWPE",
@@ -69,31 +85,15 @@
     "brand": "Timex",
     "image": "https://m.media-amazon.com/images/I/41qGep6iZAL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0D138Q5PK?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$45.09"
+    "price": "$46.24"
   },
   {
-    "asin": "B07T85L1TJ",
-    "title": "Casio MTP-S120L Series | Solar Analog Watch | Stainless Steel Case | NATO Nylon Strap | Day & Date Display | 100M Water Resistant | Luminous Hands | Military Style",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/415HRde8pAL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07T85L1TJ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$111.26"
-  },
-  {
-    "asin": "B004VR9HP2",
-    "title": "Timex Unisex Weekender 38mm Watch, Cream Dial with Olive Fabric Strap | Field-Inspired Dial with Arabic Numerals on Polished Silver-Tone Brass Case, INDIGLO Backlight & Water Resistant to 30m",
+    "asin": "B000SZNSVA",
+    "title": "Timex Men's Expedition Camper 39mm Watch, Resin Case, Gray Fabric Strap | Lightweight Outdoor Design, Easy-Set Quick-Date & Durable Resin Case with Adjustable Strap & Luminous Hands",
     "brand": "Timex",
-    "image": "https://m.media-amazon.com/images/I/41fSy2N7POL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B004VR9HP2?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$67.00"
-  },
-  {
-    "asin": "B0977J8LZK",
-    "title": "SEIKO SRPG37 Automatic Watch for Men - 5 Sports Field Series - Black | Stainless Steel Case, Curved Hardlex Crystal, Black Nylon Strap, 100m Water Resistant, and Day/Date Display",
-    "brand": "SEIKO",
-    "image": "https://m.media-amazon.com/images/I/415ekkPTO+S._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0977J8LZK?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$252.00"
+    "image": "https://m.media-amazon.com/images/I/41BaAxWp-9L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B000SZNSVA?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$55.00"
   },
   {
     "asin": "B00LW3RP0W",
@@ -104,12 +104,12 @@
     "price": "$64.26"
   },
   {
-    "asin": "B0B9177YKG",
-    "title": "CITIZEN Men's Eco-Drive Avion 43mm Stainless Steel BM7550-01E",
-    "brand": "CITIZEN",
-    "image": "https://m.media-amazon.com/images/I/51S0l0rjK8L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0B9177YKG?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$187.50"
+    "asin": "B009KYJAJY",
+    "title": "Casio Men's MDV106-1AV 200M Black Dive Watch (MDV106-1A)",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/41xJPhoDkpL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B009KYJAJY?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$68.88"
   },
   {
     "asin": "B0GK1T2YLS",
@@ -128,28 +128,20 @@
     "price": "$52.92"
   },
   {
-    "asin": "B000SZNSVA",
-    "title": "Timex Men's Expedition Camper 39mm Watch, Resin Case, Gray Fabric Strap | Lightweight Outdoor Design, Easy-Set Quick-Date & Durable Resin Case with Adjustable Strap & Luminous Hands",
-    "brand": "Timex",
-    "image": "https://m.media-amazon.com/images/I/41BaAxWp-9L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B000SZNSVA?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$55.00"
-  },
-  {
-    "asin": "B009KYJAJY",
-    "title": "Casio Men's MDV106-1AV 200M Black Dive Watch (MDV106-1A)",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/41xJPhoDkpL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B009KYJAJY?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$68.88"
-  },
-  {
     "asin": "B07SKKR5CX",
     "title": "CITIZEN Men's Eco-Drive Garrison 42mm Stainless Steel BM6838-17L",
     "brand": "CITIZEN",
     "image": "https://m.media-amazon.com/images/I/51E-FxNu8NL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B07SKKR5CX?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$292.50"
+    "price": "$179.94"
+  },
+  {
+    "asin": "B0B9177YKG",
+    "title": "CITIZEN Men's Eco-Drive Avion 43mm Stainless Steel BM7550-01E",
+    "brand": "CITIZEN",
+    "image": "https://m.media-amazon.com/images/I/51S0l0rjK8L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0B9177YKG?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$187.50"
   },
   {
     "asin": "B07WP5XP8S",
@@ -157,7 +149,7 @@
     "brand": "Timex",
     "image": "https://m.media-amazon.com/images/I/41dZAhpWbaL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B07WP5XP8S?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$54.77"
+    "price": "$55.04"
   },
   {
     "asin": "B009AZ1TX8",
@@ -168,6 +160,22 @@
     "price": "$67.95"
   },
   {
+    "asin": "B0GKVS878X",
+    "title": "IRONWAY Field Watch Men, 41mm Military Analog Wrist Watch (Nomad) | Military Analog, Casual Watch, Outdoor Watch, Sapphire Crystal, Day-Date, NATO Strap, Japanese Quartz Movement, Work Watch",
+    "brand": "IRONWAY",
+    "image": "https://m.media-amazon.com/images/I/41-3wTuKlQL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0GKVS878X?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$89.95"
+  },
+  {
+    "asin": "B08R79KQN7",
+    "title": "Infantry Mens Military Field Watch, Glow in the Dark Luminous, Green Nylon | Full Luminous Dial, 12/24H Army Time, Waterproof, Easy Night Read, Outdoor Work Sport",
+    "brand": "Infantry",
+    "image": "https://m.media-amazon.com/images/I/5148bBTOcUL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B08R79KQN7?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$19.99"
+  },
+  {
     "asin": "B008T9QG7K",
     "title": "Timex Unisex Weekender 38mm Watch, Gray Dial with Gray and Orange Strap | Field-Inspired Dial with Arabic Numerals on Polished Silver-Tone Brass Case, INDIGLO Backlight & Water Resistant to 30m",
     "brand": "Timex",
@@ -176,12 +184,20 @@
     "price": "$59.00"
   },
   {
-    "asin": "B0GKVS878X",
-    "title": "IRONWAY Field Watch Men, 41mm Military Analog Wrist Watch (Nomad) | Military Analog, Casual Watch, Outdoor Watch, Sapphire Crystal, Day-Date, NATO Strap, Japanese Quartz Movement, Work Watch",
-    "brand": "IRONWAY",
-    "image": "https://m.media-amazon.com/images/I/41-3wTuKlQL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0GKVS878X?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$89.95"
+    "asin": "B005JVP0LE",
+    "title": "Casio Men's Quartz Day-Date Indicator Black Resin Dive Watch (Model: MRW200H-1BV)",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/41jgcnGjSiL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B005JVP0LE?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$26.63"
+  },
+  {
+    "asin": "B004VRD6FY",
+    "title": "Timex Men's Expedition Metal Field 37mm Watch, Silver-Tone Case | Adjustable Brown 18mm Genuine Leather Strap Fits Up to 8-Inch Wrist Circumference & Cream Dial with Date Window at 3 O'clock",
+    "brand": "Timex",
+    "image": "https://m.media-amazon.com/images/I/31FtOClEUEL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B004VRD6FY?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$46.36"
   },
   {
     "asin": "B07CZVQS9P",
@@ -192,12 +208,12 @@
     "price": "$22.99"
   },
   {
-    "asin": "B004VRD6FY",
-    "title": "Timex Men's Expedition Metal Field 37mm Watch, Silver-Tone Case | Adjustable Brown 18mm Genuine Leather Strap Fits Up to 8-Inch Wrist Circumference & Cream Dial with Date Window at 3 O'clock",
-    "brand": "Timex",
-    "image": "https://m.media-amazon.com/images/I/31FtOClEUEL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B004VRD6FY?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$46.36"
+    "asin": "B0DPQCP2DD",
+    "title": "ADDIESDIVE Analog Field Watches for Men VH31 Glowing Easy to Read Dial 100M Waterproof Sweep Second Hand Tactical Military Black Mens Quartz Wristwatch",
+    "brand": "ADDIESDIVE",
+    "image": "https://m.media-amazon.com/images/I/41vxgUypEEL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DPQCP2DD?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$57.99"
   },
   {
     "asin": "B0000TIISW",
@@ -216,12 +232,20 @@
     "price": "$53.00"
   },
   {
-    "asin": "B08R79KQN7",
-    "title": "Infantry Mens Military Field Watch, Glow in the Dark Luminous, Green Nylon | Full Luminous Dial, 12/24H Army Time, Waterproof, Easy Night Read, Outdoor Work Sport",
-    "brand": "Infantry",
-    "image": "https://m.media-amazon.com/images/I/5148bBTOcUL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B08R79KQN7?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$19.99"
+    "asin": "B000GAWSDG",
+    "title": "Casio Men's Vintage F91W-1 Resin Strap Digital Sport Watch",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/31h6Y5uuSRL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B000GAWSDG?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$21.92"
+  },
+  {
+    "asin": "B0971RSBV2",
+    "title": "SEIKO SRPG31 Automatic Watch for Men - 5 Sports Field Series - Blue Gray | Stainless Steel Case, Blue-Gray Nylon Strap, 100m Water Resistant, and Day/Date Display",
+    "brand": "SEIKO",
+    "image": "https://m.media-amazon.com/images/I/41qgMvY6-xS._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0971RSBV2?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$252.00"
   },
   {
     "asin": "B008AXYWHQ",
@@ -232,12 +256,20 @@
     "price": "$130.90"
   },
   {
-    "asin": "B000GAWSDG",
-    "title": "Casio Men's Vintage F91W-1 Resin Strap Digital Sport Watch",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/31h6Y5uuSRL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B000GAWSDG?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$21.92"
+    "asin": "B0FBRTDQGS",
+    "title": "BERNY Titanium Automatic Watch, 10ATM Waterproof Men's Military Field Watch | Super Luminous, AR Scratch-Resistant Sapphire, Date Calendar,Miyota 8215 Mechanical Movement, Ideal Birthday Present",
+    "brand": "BERNY",
+    "image": "https://m.media-amazon.com/images/I/41DzEFm2CbL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0FBRTDQGS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$116.99"
+  },
+  {
+    "asin": "B0BK23YLS4",
+    "title": "Timex Men's Expedition 41mm Watch, Green Case, Digital Dial, Black Strap | 100-Hour Chronograph with Lap & Split Times, Three Alarms & INDIGLO Backlight, Water Resistant to 100m",
+    "brand": "Timex",
+    "image": "https://m.media-amazon.com/images/I/418M0xVpDzL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0BK23YLS4?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$38.86"
   },
   {
     "asin": "B01N7VK2K2",
@@ -246,29 +278,5 @@
     "image": "https://m.media-amazon.com/images/I/41qXfrx7lRL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B01N7VK2K2?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$49.70"
-  },
-  {
-    "asin": "B0DPQCP2DD",
-    "title": "ADDIESDIVE Analog Field Watches for Men VH31 Glowing Easy to Read Dial 100M Waterproof Sweep Second Hand Tactical Military Black Mens Quartz Wristwatch",
-    "brand": "ADDIESDIVE",
-    "image": "https://m.media-amazon.com/images/I/41vxgUypEEL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DPQCP2DD?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$57.99"
-  },
-  {
-    "asin": "B0BK23YLS4",
-    "title": "Timex Men's Expedition 41mm Watch, Green Case, Digital Dial, Black Strap | 100-Hour Chronograph with Lap & Split Times, Three Alarms & INDIGLO Backlight, Water Resistant to 100m",
-    "brand": "Timex",
-    "image": "https://m.media-amazon.com/images/I/418M0xVpDzL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0BK23YLS4?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$38.60"
-  },
-  {
-    "asin": "B0FBRTDQGS",
-    "title": "BERNY Titanium Automatic Watch, 10ATM Waterproof Men's Military Field Watch | Super Luminous, AR Scratch-Resistant Sapphire, Date Calendar,Miyota 8215 Mechanical Movement, Ideal Birthday Present",
-    "brand": "BERNY",
-    "image": "https://m.media-amazon.com/images/I/41DzEFm2CbL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0FBRTDQGS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$129.99"
   }
 ]

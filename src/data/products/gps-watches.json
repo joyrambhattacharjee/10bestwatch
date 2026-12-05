@@ -40,20 +40,20 @@
     "price": "$253.90"
   },
   {
-    "asin": "B094LR1WZK",
-    "title": "Garmin Venu 2S, Smaller-Sized GPS Smartwatch with Advanced Health Monitoring and Fitness Features, Slate Bezel with Graphite Case and Silicone Band, (010-02429-00) (Renewed)",
-    "brand": "Garmin",
-    "image": "https://m.media-amazon.com/images/I/31A55jmy1yS._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B094LR1WZK?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$169.99"
-  },
-  {
     "asin": "B095J8MDX1",
     "title": "Garmin Venu Sq, 010-02427-01 GPS Smartwatch with Bright Touchscreen Display, Up to 6 Days of Battery Life, Light Gold and White (Renewed)",
     "brand": "Garmin",
     "image": "https://m.media-amazon.com/images/I/41DH5N198wL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B095J8MDX1?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$119.99"
+  },
+  {
+    "asin": "B094LR1WZK",
+    "title": "Garmin Venu 2S, Smaller-Sized GPS Smartwatch with Advanced Health Monitoring and Fitness Features, Slate Bezel with Graphite Case and Silicone Band, (010-02429-00) (Renewed)",
+    "brand": "Garmin",
+    "image": "https://m.media-amazon.com/images/I/31A55jmy1yS._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B094LR1WZK?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$169.99"
   },
   {
     "asin": "B0GS8SLZHF",
@@ -72,6 +72,14 @@
     "price": "$249.99"
   },
   {
+    "asin": "B0GSW1631D",
+    "title": "Garmin Instinct® 3 – 50 mm, Solar, Rugged Outdoor GPS Smartwatch, Built-in Flashlight, Alpine Rush Collection Limited Edition Color, Sunburst with Sunburst/Gray Band",
+    "brand": "Garmin",
+    "image": "https://m.media-amazon.com/images/I/41rH49v5glL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0GSW1631D?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$289.99"
+  },
+  {
     "asin": "B0CWLK3P7W",
     "title": "Garmin Forerunner 265 Running GPS Smartwatch, AMOLED Display, 46mm, Aqua/Black, 010-02810-02 - Bundle w/Deco Essentials 26-Month CPS Plan",
     "brand": "Garmin",
@@ -80,20 +88,12 @@
     "price": "$314.99"
   },
   {
-    "asin": "B0BX4XG53Z",
-    "title": "Apple Watch Ultra [GPS + Cellular 49mm] Titanium Case with Midnight Ocean Band, One Size (Renewed)",
-    "brand": "Apple",
-    "image": "https://m.media-amazon.com/images/I/41NQgyV24pL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0BX4XG53Z?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$277.00"
-  },
-  {
-    "asin": "B0DD5S66GR",
-    "title": "Garmin fēnix® 8, Sapphire, 47mm, Titanium, Spark Orange/Graphite | Premium Multisport Smartwatch, AMOLED Display, GPS, Built-In Flashlight, Dive-Rated, Built-In Speakers & Mic",
+    "asin": "B07HYX9P88",
+    "title": "Garmin Instinct, Rugged Outdoor Watch with GPS, Features Glonass and Galileo, Heart Rate Monitoring and 3-Axis Compass, Graphite",
     "brand": "Garmin",
-    "image": "https://m.media-amazon.com/images/I/41r-ybdEv1L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DD5S66GR?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$749.99"
+    "image": "https://m.media-amazon.com/images/I/41f451JyRSL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07HYX9P88?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$149.95"
   },
   {
     "asin": "B0FG7L47HB",
@@ -109,7 +109,15 @@
     "brand": "Garmin",
     "image": "https://m.media-amazon.com/images/I/41qa7KhThjL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0DC6ZD31R?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$679.99"
+    "price": "$729.11"
+  },
+  {
+    "asin": "B0DD5PNZ8J",
+    "title": "Garmin fēnix® 8 Solar, Sapphire, 51mm, DLC Titanium, Black/Pebble Gray | Larger-Sized Premium Multisport Smartwatch, Solar Charging, GPS, Built-In Flashlight, Dive-Rated, Built-In Speakers & Mic",
+    "brand": "Garmin",
+    "image": "https://m.media-amazon.com/images/I/41dtKpzcZlL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DD5PNZ8J?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$849.99"
   },
   {
     "asin": "B07PLT244R",
@@ -118,6 +126,14 @@
     "image": "https://m.media-amazon.com/images/I/41PI8gPc-AL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B07PLT244R?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$113.95"
+  },
+  {
+    "asin": "B0BX4XG53Z",
+    "title": "Apple Watch Ultra [GPS + Cellular 49mm] Titanium Case with Midnight Ocean Band, One Size (Renewed)",
+    "brand": "Apple",
+    "image": "https://m.media-amazon.com/images/I/41NQgyV24pL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0BX4XG53Z?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$277.00"
   },
   {
     "asin": "B00892N53U",
@@ -152,60 +168,12 @@
     "price": "$35.99"
   },
   {
-    "asin": "B0DD5PNZ8J",
-    "title": "Garmin fēnix® 8 Solar, Sapphire, 51mm, DLC Titanium, Black/Pebble Gray | Larger-Sized Premium Multisport Smartwatch, Solar Charging, GPS, Built-In Flashlight, Dive-Rated, Built-In Speakers & Mic",
-    "brand": "Garmin",
-    "image": "https://m.media-amazon.com/images/I/41dtKpzcZlL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DD5PNZ8J?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$849.99"
-  },
-  {
     "asin": "B0C1G233HQ",
     "title": "GOLDEN HOUR Ultra-Thin Minimalist Sports Waterproof Digital Watches Men with Wide-Angle Display Rubber Strap Wrist Watch for Men Women in Army Green",
     "brand": "GOLDEN HOUR",
     "image": "https://m.media-amazon.com/images/I/418FLeO0LZL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0C1G233HQ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$25.99"
-  },
-  {
-    "asin": "B089YVVLSW",
-    "title": "Garmin 010-02293-10 Instinct Solar, Rugged Outdoor Smartwatch with Solar Charging Capabilities, Built-in Sports Apps and Health Monitoring, Graphite",
-    "brand": "Garmin",
-    "image": "https://m.media-amazon.com/images/I/41WOhW--cHL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B089YVVLSW?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$299.90"
-  },
-  {
-    "asin": "B0FS5HQ66B",
-    "title": "Smart Watch for Men Fitness Tracker GPS: Military Smart Watches for Android/iPhone Gps Watch 1.43\" AMOLED Make Answer Call Running Digital Mens Watches Samsung Compatible Step Tracker Heart Monitor",
-    "brand": "zhizhi",
-    "image": "https://m.media-amazon.com/images/I/513moGk3y0L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0FS5HQ66B?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$26.99"
-  },
-  {
-    "asin": "B09JKYS2MZ",
-    "title": "Samsung Electronics Galaxy Watch 4 Classic 46mm Smartwatch with ECG Monitor Tracker for Health Fitness Running Sleep Cycles GPS Fall Detection Bluetooth US Version, Black (Renewed)",
-    "brand": "Samsung",
-    "image": "https://m.media-amazon.com/images/I/41ptMnvrV7L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B09JKYS2MZ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$84.44"
-  },
-  {
-    "asin": "B0FS56GFKX",
-    "title": "Smart Watch for Men Fitness Tracker GPS: Military Smart Watches for Android/iPhone Gps Watch 1.43\" AMOLED Make Answer Call Running Digital Mens Watches Samsung Compatible Step Tracker Heart Monitor",
-    "brand": "zhizhi",
-    "image": "https://m.media-amazon.com/images/I/51y3CiBt2xL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0FS56GFKX?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$26.99"
-  },
-  {
-    "asin": "B0GX151CVP",
-    "title": "Smart Watches for Women,1.85\"Fitness Trackers with Answer/Call,with 2 Bands | Health Watch with Sleep Tracker/Step Counter/Heart Rate Monitor/Multi-Sport Modes/for iPhone or Android",
-    "brand": "RUXINGX",
-    "image": "https://m.media-amazon.com/images/I/51Qy8WoOyIL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0GX151CVP?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$47.99"
   },
   {
     "asin": "B09VY5NRL5",
@@ -216,6 +184,54 @@
     "price": "$149.99"
   },
   {
+    "asin": "B0FS56GFKX",
+    "title": "Smart Watch for Men Fitness Tracker GPS: Military Smart Watches for Android/iPhone Gps Watch 1.43\" AMOLED Make Answer Call Running Digital Mens Watches Samsung Compatible Step Tracker Heart Monitor",
+    "brand": "zhizhi",
+    "image": "https://m.media-amazon.com/images/I/51y3CiBt2xL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0FS56GFKX?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$26.99"
+  },
+  {
+    "asin": "B0DD5S66GR",
+    "title": "Garmin fēnix® 8, Sapphire, 47mm, Titanium, Spark Orange/Graphite | Premium Multisport Smartwatch, AMOLED Display, GPS, Built-In Flashlight, Dive-Rated, Built-In Speakers & Mic",
+    "brand": "Garmin",
+    "image": "https://m.media-amazon.com/images/I/41r-ybdEv1L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DD5S66GR?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$749.99"
+  },
+  {
+    "asin": "B0FS5HQ66B",
+    "title": "Smart Watch for Men Fitness Tracker GPS: Military Smart Watches for Android/iPhone Gps Watch 1.43\" AMOLED Make Answer Call Running Digital Mens Watches Samsung Compatible Step Tracker Heart Monitor",
+    "brand": "zhizhi",
+    "image": "https://m.media-amazon.com/images/I/513moGk3y0L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0FS5HQ66B?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$26.99"
+  },
+  {
+    "asin": "B089YVVLSW",
+    "title": "Garmin 010-02293-10 Instinct Solar, Rugged Outdoor Smartwatch with Solar Charging Capabilities, Built-in Sports Apps and Health Monitoring, Graphite",
+    "brand": "Garmin",
+    "image": "https://m.media-amazon.com/images/I/41WOhW--cHL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B089YVVLSW?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$299.90"
+  },
+  {
+    "asin": "B09JKYS2MZ",
+    "title": "Samsung Electronics Galaxy Watch 4 Classic 46mm Smartwatch with ECG Monitor Tracker for Health Fitness Running Sleep Cycles GPS Fall Detection Bluetooth US Version, Black (Renewed)",
+    "brand": "Samsung",
+    "image": "https://m.media-amazon.com/images/I/41ptMnvrV7L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B09JKYS2MZ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$84.44"
+  },
+  {
+    "asin": "B001DCEKXM",
+    "title": "Suunto Core Classic, Outdoor Watch, All Black",
+    "brand": "SUUNTO",
+    "image": "https://m.media-amazon.com/images/I/41Sj8tdFK1L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B001DCEKXM?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$149.00"
+  },
+  {
     "asin": "B0DVRZ3RPK",
     "title": "PARDIC Military GPS Smart Watch: 1.43” AMOLED AOD, Built-in GPS, Compass Altimeter Barometer, Fitness/Path Tracker, BT Call, 150+ Sports, IP69K, Voice Assist, Long Battery Life, Android/iOS",
     "brand": "PARDIC",
@@ -224,52 +240,12 @@
     "price": "$59.98"
   },
   {
-    "asin": "B07HYX9P88",
-    "title": "Garmin Instinct, Rugged Outdoor Watch with GPS, Features Glonass and Galileo, Heart Rate Monitoring and 3-Axis Compass, Graphite",
+    "asin": "B01KPUHBK6",
+    "title": "Garmin 010-01689-00 Forerunner 35; Easy-to-Use GPS Running Watch, Black",
     "brand": "Garmin",
-    "image": "https://m.media-amazon.com/images/I/41f451JyRSL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07HYX9P88?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$149.95"
-  },
-  {
-    "asin": "B086GYNBR2",
-    "title": "Casio Men's G-Shock Move, GPS + Heart Rate Running Watch, Quartz Solar Assisted Watch with Resin Strap, Red, (Model: GBD-H1000-4)",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/41tKrzoZruL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B086GYNBR2?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$450.00"
-  },
-  {
-    "asin": "B07DXGF1JD",
-    "title": "Garmin Vivoactive 3 GPS Smartwatch with Built-in Sports Apps - Black/Silver (Renewed)",
-    "brand": "Garmin",
-    "image": "https://m.media-amazon.com/images/I/41IddFtV31L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07DXGF1JD?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$129.99"
-  },
-  {
-    "asin": "B08L6ZRG5Y",
-    "title": "Apple Watch Series 6 (GPS + Cellular, 40mm) - Space Gray Aluminum Case with Black Sport Band (Renewed)",
-    "brand": "Apple",
-    "image": "https://m.media-amazon.com/images/I/41YbEt0R86L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B08L6ZRG5Y?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$134.99"
-  },
-  {
-    "asin": "B009OWZBQS",
-    "title": "Nike WM0069-100 GPS Watch",
-    "brand": "Nike",
-    "image": "https://m.media-amazon.com/images/I/41jbaG7wnRL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B009OWZBQS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$149.95"
-  },
-  {
-    "asin": "B09NWHDLN5",
-    "title": "Apple Watch Series 7 (GPS, 41mm) Blue Aluminum Case with Abyss Blue Sport Band, Regular (Renewed)",
-    "brand": "Apple",
-    "image": "https://m.media-amazon.com/images/I/41UtL4NMElL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B09NWHDLN5?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$149.00"
+    "image": "https://m.media-amazon.com/images/I/51VaOrekiuL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B01KPUHBK6?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": null
   },
   {
     "asin": "B09PDY4YWF",
@@ -280,35 +256,59 @@
     "price": "$149.99"
   },
   {
-    "asin": "B0C7PJTHVM",
-    "title": "Apple Watch Ultra [GPS + Cellular 49mm] Titanium Case with Midnight Ocean Band, One Size (Renewed Premium)",
-    "brand": "Apple",
-    "image": "https://m.media-amazon.com/images/I/41NQgyV24pL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0C7PJTHVM?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$299.00"
+    "asin": "B086GYNBR2",
+    "title": "Casio Men's G-Shock Move, GPS + Heart Rate Running Watch, Quartz Solar Assisted Watch with Resin Strap, Red, (Model: GBD-H1000-4)",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/41tKrzoZruL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B086GYNBR2?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$450.00"
   },
   {
-    "asin": "B09R3VRG1F",
-    "title": "Apple Watch Series 7 (GPS + Cellular, 45 MM) Starlight Aluminum Case with Starlight Sport Band (Renewed)",
+    "asin": "B08L6ZRG5Y",
+    "title": "Apple Watch Series 6 (GPS + Cellular, 40mm) - Space Gray Aluminum Case with Black Sport Band (Renewed)",
     "brand": "Apple",
-    "image": "https://m.media-amazon.com/images/I/41OgSf2paML._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B09R3VRG1F?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$159.99"
+    "image": "https://m.media-amazon.com/images/I/41YbEt0R86L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B08L6ZRG5Y?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$149.74"
   },
   {
-    "asin": "B0BYFD4QBJ",
-    "title": "Garmin fēnix 7 Pro Solar, Multisport GPS Smartwatch, Built-in Flashlight, Solar Charging Capability, Black",
+    "asin": "B0CMYSMWB9",
+    "title": "Amazfit Renewed Bip 5 Smart Watch for Men & Women, Alexa Built-in, GPS, Bluetooth Call, 10-Day Long Battery, Refurbished Health Fitness Tracker, Smartwatch for Android Phone & iPhone(Black)",
+    "brand": "Amazfit",
+    "image": "https://m.media-amazon.com/images/I/518JC3cI2bL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0CMYSMWB9?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$59.99"
+  },
+  {
+    "asin": "B07DXGF1JD",
+    "title": "Garmin Vivoactive 3 GPS Smartwatch with Built-in Sports Apps - Black/Silver (Renewed)",
     "brand": "Garmin",
-    "image": "https://m.media-amazon.com/images/I/41t6uJdYIzL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0BYFD4QBJ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$649.99"
+    "image": "https://m.media-amazon.com/images/I/41IddFtV31L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07DXGF1JD?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$129.99"
   },
   {
-    "asin": "B09JL8RJ6Z",
-    "title": "Samsung Galaxy Watch 4 Classic 46mm Smartwatch with ECG Monitor Tracker for Health Fitness Running Sleep Cycles GPS Fall Detection LTE US Version, Black (Renewed)",
-    "brand": "Samsung",
-    "image": "https://m.media-amazon.com/images/I/41zc0J4vVDL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B09JL8RJ6Z?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$78.44"
+    "asin": "B09NWHDLN5",
+    "title": "Apple Watch Series 7 (GPS, 41mm) Blue Aluminum Case with Abyss Blue Sport Band, Regular (Renewed)",
+    "brand": "Apple",
+    "image": "https://m.media-amazon.com/images/I/41UtL4NMElL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B09NWHDLN5?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$149.99"
+  },
+  {
+    "asin": "B07FN7QDCR",
+    "title": "Garmin vívoactive 3 GPS Smartwatch - White & Stainless (Renewed)",
+    "brand": "Garmin",
+    "image": "https://m.media-amazon.com/images/I/41eQ6u5NsNL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07FN7QDCR?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$149.99"
+  },
+  {
+    "asin": "B009OWZBQS",
+    "title": "Nike WM0069-100 GPS Watch",
+    "brand": "Nike",
+    "image": "https://m.media-amazon.com/images/I/41jbaG7wnRL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B009OWZBQS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$149.95"
   }
 ]

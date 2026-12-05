@@ -8,14 +8,6 @@
     "price": "$9.99"
   },
   {
-    "asin": "B008FG6ZRI",
-    "title": "CITIZEN Men's Quartz Classic 39.5mm Stainless Steel BF0580-57L",
-    "brand": "CITIZEN",
-    "image": "https://m.media-amazon.com/images/I/51hTM1N2GSL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B008FG6ZRI?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$117.95"
-  },
-  {
     "asin": "B0CFDKRBWY",
     "title": "TWOPTION Womens Waterproof Wrist Watch,Women's Small Thin Analog Bracelet Quartz Watch Dainty Christmas Gifts (Gold-15#)",
     "brand": "TWOPTION",
@@ -32,20 +24,28 @@
     "price": "$23.96"
   },
   {
-    "asin": "B07FFBHM7F",
-    "title": "Timex Men's Expedition Scout 40mm Watch, Cream Dial, Green Fabric Strap | Rugged Field Design with Full Arabic Numerals, Adjustable Strap, INDIGLO Backlight & 50m Water Resistance",
-    "brand": "Timex",
-    "image": "https://m.media-amazon.com/images/I/41p+p3ZE1xL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07FFBHM7F?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$46.90"
-  },
-  {
     "asin": "B072P1WLGL",
     "title": "Timex Easy Reader 38mm Watch, Silver-Tone Case Blue Dial Brown Croco Strap | Full Arabic Numerals with Date Window at 3 O'Clock, 20mm Leather Strap, Mineral Glass Crystal & INDIGLO Backlight",
     "brand": "Timex",
     "image": "https://m.media-amazon.com/images/I/41Nt52qy8xL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B072P1WLGL?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$41.30"
+  },
+  {
+    "asin": "B008FG6ZRI",
+    "title": "CITIZEN Men's Quartz Classic 39.5mm Stainless Steel BF0580-57L",
+    "brand": "CITIZEN",
+    "image": "https://m.media-amazon.com/images/I/51hTM1N2GSL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B008FG6ZRI?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$123.95"
+  },
+  {
+    "asin": "B07FFBHM7F",
+    "title": "Timex Men's Expedition Scout 40mm Watch, Cream Dial, Green Fabric Strap | Rugged Field Design with Full Arabic Numerals, Adjustable Strap, INDIGLO Backlight & 50m Water Resistance",
+    "brand": "Timex",
+    "image": "https://m.media-amazon.com/images/I/41p+p3ZE1xL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07FFBHM7F?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$46.90"
   },
   {
     "asin": "B009LSKPYI",
@@ -64,20 +64,20 @@
     "price": "$9.98"
   },
   {
-    "asin": "B017SN1OI8",
-    "title": "Fossil Men's Watch, Grant Quartz Chronograph Watch",
-    "brand": "Fossil",
-    "image": "https://m.media-amazon.com/images/I/41OHta3+sfL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B017SN1OI8?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$105.26"
-  },
-  {
     "asin": "B07Z8VVNQ8",
     "title": "OLEVS Blue Watches for Men Luxury Analog Stainless Steel Dress Mens Watches | Fashion Mens Wrist Watch Classic Nice Luminous Sport Mens Watches Gold and Silver Chronograph Moon Phase Relojes Para Hombres",
     "brand": "OLEVS",
     "image": "https://m.media-amazon.com/images/I/51N4C2yPvLL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B07Z8VVNQ8?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$42.77"
+  },
+  {
+    "asin": "B017SN1OI8",
+    "title": "Fossil Men's Watch, Grant Quartz Chronograph Watch",
+    "brand": "Fossil",
+    "image": "https://m.media-amazon.com/images/I/41OHta3+sfL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B017SN1OI8?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$102.40"
   },
   {
     "asin": "B009KYJAJY",
@@ -96,22 +96,6 @@
     "price": "$25.26"
   },
   {
-    "asin": "B003DZDX76",
-    "title": "Casio General Men's Watches, Silver/Black/Gold, One Size, Casual",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/41tcmI2LWZL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B003DZDX76?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$50.95"
-  },
-  {
-    "asin": "B0FNQRDH32",
-    "title": "Kakabi Watch for Men, Fashion Minimalist Wrist Watch Waterproof Quartz Analog Date with Leather Strap",
-    "brand": "Kakabi",
-    "image": "https://m.media-amazon.com/images/I/4138KLow6sL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0FNQRDH32?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$9.99"
-  },
-  {
     "asin": "B08TB1MF6F",
     "title": "Tissot PRX, Swiss Quartz, 40mm, Blue Dial, Men’s Watch",
     "brand": "Tissot",
@@ -120,44 +104,12 @@
     "price": "$450.00"
   },
   {
-    "asin": "B003GEXJBY",
-    "title": "Casio - Mens Watch - AQ230A7D, Silver, Core",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/41PNHhNl8RL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B003GEXJBY?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$52.95"
-  },
-  {
-    "asin": "B0FJXHQ86B",
-    "title": "Kakabi Men's Easy to Read Watch, Unisex Military Sport Analog Quartz Casual Wristwatch with Comfortable Silicone Strap, 24 Hour Time, 30M Water Resistance",
-    "brand": "Kakabi",
-    "image": "https://m.media-amazon.com/images/I/41OiUaT2jlL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0FJXHQ86B?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$9.99"
-  },
-  {
-    "asin": "B009BEOAGQ",
-    "title": "Fossil Women's Watch, Riley Quartz Stainless Steel Multifunction Watch for Women, Color: Gold Glitz",
+    "asin": "B0B4H6K6J7",
+    "title": "Fossil Women's Watch, Raquel Quartz Stainless Steel Three-Hand Watch for Women, Color: Gold",
     "brand": "Fossil",
-    "image": "https://m.media-amazon.com/images/I/41+iWkVhYZL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B009BEOAGQ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$82.87"
-  },
-  {
-    "asin": "B073ZHGNVC",
-    "title": "Casio Men's Watch XL Series G-Shock Quartz 200M Water Resistant, Shock Resistant, Super Matte Grey Finish, Durable Resin, Men's Wrist Watches, Digital Casio G-Shock for Men (Model GA-700UC-8ACR)",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/41o5VGCK6PL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B073ZHGNVC?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$110.00"
-  },
-  {
-    "asin": "B079D8QRRL",
-    "title": "Fossil Men's Minimalist Quartz Stainless Steel and Black Leather Three-Hand Watch for Men, Color: Black",
-    "brand": "Fossil",
-    "image": "https://m.media-amazon.com/images/I/31q-rZSbuSL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B079D8QRRL?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$102.00"
+    "image": "https://m.media-amazon.com/images/I/31+BeBHkViL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0B4H6K6J7?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$115.32"
   },
   {
     "asin": "B005JVP0LE",
@@ -168,12 +120,36 @@
     "price": "$26.63"
   },
   {
-    "asin": "B07RGBB386",
-    "title": "OLEVS Gold Brown Leather Band Watch for Men Dress Day Date Waterproof | Mens Brown Leather Watch Gold Face 39mm Casual Quartz Men'S Wrist Watch Roman Numeral Luminous Classic Style For Daily Wear",
-    "brand": "OLEVS",
-    "image": "https://m.media-amazon.com/images/I/41B9AficMuL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07RGBB386?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$36.77"
+    "asin": "B0FNQRDH32",
+    "title": "Kakabi Watch for Men, Fashion Minimalist Wrist Watch Waterproof Quartz Analog Date with Leather Strap",
+    "brand": "Kakabi",
+    "image": "https://m.media-amazon.com/images/I/4138KLow6sL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0FNQRDH32?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$9.99"
+  },
+  {
+    "asin": "B003DZDX76",
+    "title": "Casio General Men's Watches, Silver/Black/Gold, One Size, Casual",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/41tcmI2LWZL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B003DZDX76?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$50.95"
+  },
+  {
+    "asin": "B009BEOAGQ",
+    "title": "Fossil Women's Watch, Riley Quartz Stainless Steel Multifunction Watch for Women, Color: Gold Glitz",
+    "brand": "Fossil",
+    "image": "https://m.media-amazon.com/images/I/41+iWkVhYZL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B009BEOAGQ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$82.87"
+  },
+  {
+    "asin": "B0FJXHQ86B",
+    "title": "Kakabi Men's Easy to Read Watch, Unisex Military Sport Analog Quartz Casual Wristwatch with Comfortable Silicone Strap, 24 Hour Time, 30M Water Resistance",
+    "brand": "Kakabi",
+    "image": "https://m.media-amazon.com/images/I/41OiUaT2jlL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0FJXHQ86B?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$9.99"
   },
   {
     "asin": "B0DSM2PPMZ",
@@ -184,12 +160,20 @@
     "price": "$99.99"
   },
   {
-    "asin": "B0DG5F3P77",
-    "title": "LN LENQIN Mens Watches Waterproof Stainless Steel Watch for Men | Analog Quartz Watch for Men Fashion Business Designer Mens Wristwatch with Date Luminous",
-    "brand": "LN LENQIN",
-    "image": "https://m.media-amazon.com/images/I/41OLLY0vR7L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DG5F3P77?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$9.99"
+    "asin": "B003GEXJBY",
+    "title": "Casio - Mens Watch - AQ230A7D, Silver, Core",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/41PNHhNl8RL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B003GEXJBY?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$52.95"
+  },
+  {
+    "asin": "B07RGBB386",
+    "title": "OLEVS Gold Brown Leather Band Watch for Men Dress Day Date Waterproof | Mens Brown Leather Watch Gold Face 39mm Casual Quartz Men'S Wrist Watch Roman Numeral Luminous Classic Style For Daily Wear",
+    "brand": "OLEVS",
+    "image": "https://m.media-amazon.com/images/I/41B9AficMuL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07RGBB386?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$36.77"
   },
   {
     "asin": "B0D49943W5",
@@ -200,36 +184,20 @@
     "price": "$57.99"
   },
   {
+    "asin": "B07RD81XJS",
+    "title": "Invicta Mens Pro Diver Quartz Watch, Two Tone, 30021",
+    "brand": "Invicta",
+    "image": "https://m.media-amazon.com/images/I/418e90GRQeL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07RD81XJS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$64.02"
+  },
+  {
     "asin": "B0CY86MLN5",
     "title": "LN LENQIN Mens Watches Analog Quartz Sports Waterproof Watch for Men Women | Unisex Nurse Watch for Men Women Medical Professionals Military Time with Second Hand Glowing Easy to Read Dial",
     "brand": "LN LENQIN",
     "image": "https://m.media-amazon.com/images/I/41XtXWW28jL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0CY86MLN5?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$9.98"
-  },
-  {
-    "asin": "B07RD81XJS",
-    "title": "Invicta Mens Pro Diver Quartz Watch, Two Tone, 30021",
-    "brand": "Invicta",
-    "image": "https://m.media-amazon.com/images/I/418e90GRQeL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07RD81XJS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$65.46"
-  },
-  {
-    "asin": "B07BS51K89",
-    "title": "Casio MTP-VD01D-1BV Men's Enticer Stainless Steel Black Dial Casual Analog Sporty Watch, Silver, 48×42×10.7mm, Quartz Movement",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/51rOqYvyeZL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07BS51K89?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$58.95"
-  },
-  {
-    "asin": "B000GAYQJ0",
-    "title": "Casio A158WA Series | Unisex Digital Watch | Silver/Black | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/410yNCeAVmL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B000GAYQJ0?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": null
   },
   {
     "asin": "B0D1TJFSKG",
@@ -248,12 +216,20 @@
     "price": "$59.00"
   },
   {
-    "asin": "B0CW11842W",
-    "title": "LN LENQIN Mens Watches Easy Read Analog Quartz Waterproof Watch for Men | Sport watch with Date and 38mm Stainless Steel Expansion Band,3ATM Daily Waterproof, Minimalist Business Style",
-    "brand": "LN LENQIN",
-    "image": "https://m.media-amazon.com/images/I/51+tQ3V1LAL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0CW11842W?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$15.99"
+    "asin": "B000LAKYW8",
+    "title": "Casio A168WA-1 Vintage Digital Watch for Men & Women, Stainless Steel Bracelet, Electro-Luminescent Backlight, 7-Year Battery, Daily Alarm, Stopwatch, Water Resistant",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/51YBC7i8gUL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B000LAKYW8?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$29.92"
+  },
+  {
+    "asin": "B000GAYQJ0",
+    "title": "Casio A158WA Series | Unisex Digital Watch | Silver/Black | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/410yNCeAVmL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B000GAYQJ0?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": null
   },
   {
     "asin": "B074BS3RM3",
@@ -264,12 +240,12 @@
     "price": "$17.99"
   },
   {
-    "asin": "B0DN4KSLRV",
-    "title": "LN LENQIN Mens Watches Stainless Steel Analog Quartz Watch for Men | Easy Reader 38 mm Fashion Business Waterproof Men's Wrist Watches with Date and Expansion Band",
+    "asin": "B0CW11842W",
+    "title": "LN LENQIN Mens Watches Easy Read Analog Quartz Waterproof Watch for Men | Sport watch with Date and 38mm Stainless Steel Expansion Band,3ATM Daily Waterproof, Minimalist Business Style",
     "brand": "LN LENQIN",
-    "image": "https://m.media-amazon.com/images/I/41OKoy-7l-L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DN4KSLRV?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$15.19"
+    "image": "https://m.media-amazon.com/images/I/51+tQ3V1LAL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0CW11842W?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$15.99"
   },
   {
     "asin": "B0CQFRJ5ZK",
@@ -280,11 +256,43 @@
     "price": "$42.77"
   },
   {
+    "asin": "B0DN4KSLRV",
+    "title": "LN LENQIN Mens Watches Stainless Steel Analog Quartz Watch for Men | Easy Reader 38 mm Fashion Business Waterproof Men's Wrist Watches with Date and Expansion Band",
+    "brand": "LN LENQIN",
+    "image": "https://m.media-amazon.com/images/I/41OKoy-7l-L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DN4KSLRV?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$15.19"
+  },
+  {
     "asin": "B01AFTLZKY",
     "title": "Citizen Quartz Mens Watch, Stainless Steel with Leather strap, Casual, Black (Model: BI5000-01A)",
     "brand": "CITIZEN",
     "image": "https://m.media-amazon.com/images/I/41tIUFZWuGS._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B01AFTLZKY?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$143.30"
+    "price": "$143.07"
+  },
+  {
+    "asin": "B0DGGJ6J1Y",
+    "title": "BERNY Dainty Gold Watch for Women Japanese Quartz All Stainless Steel | Vintage Copper Mirror Shape, 3ATM Waterproof, Fashion Casual Wrist Watch, Luxury Gift for Her, Elegant Female Accessory",
+    "brand": "BERNY",
+    "image": "https://m.media-amazon.com/images/I/31xRgTLp4yL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DGGJ6J1Y?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$57.99"
+  },
+  {
+    "asin": "B00YTY4ABI",
+    "title": "Timex Easy Reader 38mm Watch, Gold-Tone Cream Dial Brown Leather Strap | Full Arabic Numerals with Date Window at 3 O'Clock, 20mm Leather Strap, Mineral Glass Crystal & INDIGLO Backlight",
+    "brand": "Timex",
+    "image": "https://m.media-amazon.com/images/I/41i1mCPhXaL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B00YTY4ABI?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$48.92"
+  },
+  {
+    "asin": "B07BS51K89",
+    "title": "Casio MTP-VD01D-1BV Men's Enticer Stainless Steel Black Dial Casual Analog Sporty Watch, Silver, 48×42×10.7mm, Quartz Movement",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/51rOqYvyeZL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07BS51K89?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$47.68"
   }
 ]

@@ -24,6 +24,14 @@
     "price": "$7.99"
   },
   {
+    "asin": "B0GQVKVFXM",
+    "title": "Apple Watch Band - Sport Band - 40mm - Clementine - M/L",
+    "brand": "Apple",
+    "image": "https://m.media-amazon.com/images/I/21rbgzQnPGL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0GQVKVFXM?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$14.77"
+  },
+  {
     "asin": "B07F1RRQXQ",
     "title": "Fullmosa Metal Band Compatible with Apple Watch Bands with Case for Men | 45/44/42/46/49/41/40/38mm Classic Stainless Steel Strap,Fits iWatch Series 12 11 10 9 8 7 6 5 4 Ultra SE 3 2 1, Black",
     "brand": "Fullmosa",
@@ -40,14 +48,6 @@
     "price": "$6.51"
   },
   {
-    "asin": "B0815Y9Z2T",
-    "title": "STIROLL Slim Leather Band Compatible with Apple Watch Bands for Women | Genuine Leather Thin Strap, 40/41/38/42mm(Series 12 11 10), Fits iWatch SE 9 8 7 6 5 4 3 2 1, for Small Wrists, Daily Wear",
-    "brand": "STIROLL",
-    "image": "https://m.media-amazon.com/images/I/41ANIKclqFL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0815Y9Z2T?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$9.99"
-  },
-  {
     "asin": "B0CKP9S961",
     "title": "Lerobo Nylon Band Compatible with Apple Watch Band 42mm 44mm 45mm 46mm 49mm | Stretchy Breathable Sport Strap for Women Men Compatible with Apple Watch Series 12 11 10 9 8 7 6 5 4 3 2 1 SE Ultra, Black",
     "brand": "Lerobo",
@@ -56,12 +56,12 @@
     "price": "$6.29"
   },
   {
-    "asin": "B0BK2CY83Q",
-    "title": "NOMAD Sport Band - 45mm Orange Apple Watch Ultra 2 Band, Ultra 1-4 | Designed to give your Apple Watch a modern look for intense workouts, Compatible with New Series 12, Series 1-11, and SE",
-    "brand": "NOMAD",
-    "image": "https://m.media-amazon.com/images/I/41HDvAxjW6L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0BK2CY83Q?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$40.80"
+    "asin": "B0815Y9Z2T",
+    "title": "STIROLL Slim Leather Band Compatible with Apple Watch Bands for Women | Genuine Leather Thin Strap, 40/41/38/42mm(Series 12 11 10), Fits iWatch SE 9 8 7 6 5 4 3 2 1, for Small Wrists, Daily Wear",
+    "brand": "STIROLL",
+    "image": "https://m.media-amazon.com/images/I/41ANIKclqFL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0815Y9Z2T?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$9.99"
   },
   {
     "asin": "B0B7CZDQ92",
@@ -80,12 +80,60 @@
     "price": "$47.35"
   },
   {
+    "asin": "B0CDG7ZD73",
+    "title": "Engraved Leopard Bands Compatible with Apple Watch Band Women Soft Silicone | Two-Tone Cheetah Smartwatch Strap for iWatch, Apple Watch 11 10 9 8 7 6 5 4 3 2 SE Ultra, 40mm 41mm 42mm 44mm 45mm 38mm 46mm",
+    "brand": "CreateGreat",
+    "image": "https://m.media-amazon.com/images/I/41foGScM7VL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0CDG7ZD73?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$7.99"
+  },
+  {
     "asin": "B0CT68H61Q",
     "title": "Anne Klein Silicone Adjustable Bracelet for Apple Watch",
     "brand": "Anne Klein",
     "image": "https://m.media-amazon.com/images/I/31Bs5Z30sVL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0CT68H61Q?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$85.00"
+  },
+  {
+    "asin": "B0BK2CY83Q",
+    "title": "NOMAD Sport Band - 45mm Orange Apple Watch Ultra 2 Band, Ultra 1-4 | Designed to give your Apple Watch a modern look for intense workouts, Compatible with New Series 12, Series 1-11, and SE",
+    "brand": "NOMAD",
+    "image": "https://m.media-amazon.com/images/I/41HDvAxjW6L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0BK2CY83Q?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$40.80"
+  },
+  {
+    "asin": "B0DJ1LH7F9",
+    "title": "Tory Burch Women's Eleanor Two-Tone Stainless Steel Band for Apple Watch® (Model: TBS0104E)",
+    "brand": "Tory Burch",
+    "image": "https://m.media-amazon.com/images/I/316mbkI3ZuL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DJ1LH7F9?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$240.00"
+  },
+  {
+    "asin": "B0BZ4BMCKT",
+    "title": "Lenrao Compatible with Apple Watch Bands for Men 44mm 45mm 46m 42mm 49mm, Velcro Sport Stretchy Nylon Loop Braided Breathable Strap for iWatch Bands Men Series Ultra Se 11 10 9 8 7 6 5 4 3 2 1",
+    "brand": "Lenrao",
+    "image": "https://m.media-amazon.com/images/I/51OrFN2y-JL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0BZ4BMCKT?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$14.99"
+  },
+  {
+    "asin": "B0CQPJ7F4N",
+    "title": "Anne Klein Silicone Adjustable Bracelet for Apple Watch",
+    "brand": "Anne Klein",
+    "image": "https://m.media-amazon.com/images/I/31CVCnv1YnL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0CQPJ7F4N?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$80.00"
+  },
+  {
+    "asin": "B0BNXKDZY4",
+    "title": "6 Pack Thin Slim Soft Silicone Bands Compatible with Apple Watch Women Men | 38mm 40mm 41mm 42mm 44mm 45mm 46mm 49mm, Waterproof Sport Strap Wristbands for iWatch Series 11/10/9/8/7/6/5/4/3/2/1 SE Ultra",
+    "brand": "Distore",
+    "image": "https://m.media-amazon.com/images/I/51OWOalUQnL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0BNXKDZY4?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$8.99"
   },
   {
     "asin": "B0CSYY9F8H",
@@ -104,44 +152,12 @@
     "price": "$11.98"
   },
   {
-    "asin": "B0BNXKDZY4",
-    "title": "6 Pack Thin Slim Soft Silicone Bands Compatible with Apple Watch Women Men | 38mm 40mm 41mm 42mm 44mm 45mm 46mm 49mm, Waterproof Sport Strap Wristbands for iWatch Series 11/10/9/8/7/6/5/4/3/2/1 SE Ultra",
-    "brand": "Distore",
-    "image": "https://m.media-amazon.com/images/I/51OWOalUQnL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0BNXKDZY4?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$8.99"
-  },
-  {
     "asin": "B0CGVLP31L",
     "title": "Floral Engraved Band Compatible with Apple Watch Band 40mm 41mm 38mm 42mm 44mm 45mm 46mm 49mm Women, Soft Silicone Embossed Flower Strap for iWatch Band Series SE Ultra 12 11 10 9 8 7 6 5 4 Black 38",
     "brand": "MEULOT",
     "image": "https://m.media-amazon.com/images/I/3111156WDGL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0CGVLP31L?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$7.99"
-  },
-  {
-    "asin": "B0CDG7ZD73",
-    "title": "Engraved Leopard Bands Compatible with Apple Watch Band Women Soft Silicone | Two-Tone Cheetah Smartwatch Strap for iWatch, Apple Watch 11 10 9 8 7 6 5 4 3 2 SE Ultra, 40mm 41mm 42mm 44mm 45mm 38mm 46mm",
-    "brand": "CreateGreat",
-    "image": "https://m.media-amazon.com/images/I/41foGScM7VL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0CDG7ZD73?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$7.99"
-  },
-  {
-    "asin": "B0BZ4BMCKT",
-    "title": "Lenrao Compatible with Apple Watch Bands for Men 44mm 45mm 46m 42mm 49mm, Velcro Sport Stretchy Nylon Loop Braided Breathable Strap for iWatch Bands Men Series Ultra Se 11 10 9 8 7 6 5 4 3 2 1",
-    "brand": "Lenrao",
-    "image": "https://m.media-amazon.com/images/I/51OrFN2y-JL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0BZ4BMCKT?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$14.99"
-  },
-  {
-    "asin": "B088647SYS",
-    "title": "MNBVCXZ Genuine Leather Band Compatible with Apple Watch Strap iWatch Women | Soft Lightweight Comfort Durable, Fit Series 12 11 SE 10 9 8 7 6 5 4 3 2 1 Ultra, 42mm 41mm 40mm 38mm, Pink Sand/Rose Gold",
-    "brand": "MNBVCXZ",
-    "image": "https://m.media-amazon.com/images/I/41vlHDmN+aL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B088647SYS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$11.99"
   },
   {
     "asin": "B082MTXKVR",
@@ -152,20 +168,12 @@
     "price": "$34.99"
   },
   {
-    "asin": "B098D4GT8J",
-    "title": "Easuny 5 Pack Stretchy Bands Compatible with Apple Watch Bands for Women | Elastic Fabric Nylon Strap for iWatch 38mm 40mm 41mm 42mm 44mm 45mm 46mm SE 3 2 1 Series 12 11 10 9 8 7 6 5 4 Boho Solo Loop",
-    "brand": "Easuny",
-    "image": "https://m.media-amazon.com/images/I/61JTiSPWM8L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B098D4GT8J?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$12.99"
-  },
-  {
-    "asin": "B0CQPJ7F4N",
-    "title": "Anne Klein Silicone Adjustable Bracelet for Apple Watch",
-    "brand": "Anne Klein",
-    "image": "https://m.media-amazon.com/images/I/31CVCnv1YnL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0CQPJ7F4N?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$80.00"
+    "asin": "B0879H3NFN",
+    "title": "Light Resin Band Compatible with Apple Watch Bands for Women Men,Rainbow | 38/40/41/42mm(Series 12/11/10),Lightweight Fashion Adjustable Band for iWatch Series 12/11/10/9/8/7/6/5/4/3/2/1/SE3/SE2/SE",
+    "brand": "Light House",
+    "image": "https://m.media-amazon.com/images/I/41bRiB1oYcL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0879H3NFN?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$21.83"
   },
   {
     "asin": "B08NJXMHRP",
@@ -184,20 +192,12 @@
     "price": "$75.00"
   },
   {
-    "asin": "B09K4H8HNS",
-    "title": "Rose Gold Cute Luxury Metal Diamond Slim Glitter Apple Watch Band 38mm 40mm 42mm 44mm iwatch se Series 6543,Apple Watch Series 7 45mm Band for Women Bling,Apple Watch se Series 3 38mm Band Womens",
-    "brand": "Musk-MSKR",
-    "image": "https://m.media-amazon.com/images/I/51e3fXxfFmL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B09K4H8HNS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$15.95"
-  },
-  {
-    "asin": "B0879H3NFN",
-    "title": "Light Resin Band Compatible with Apple Watch Bands for Women Men,Rainbow | 38/40/41/42mm(Series 12/11/10),Lightweight Fashion Adjustable Band for iWatch Series 12/11/10/9/8/7/6/5/4/3/2/1/SE3/SE2/SE",
-    "brand": "Light House",
-    "image": "https://m.media-amazon.com/images/I/41bRiB1oYcL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0879H3NFN?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$21.83"
+    "asin": "B088647SYS",
+    "title": "MNBVCXZ Genuine Leather Band Compatible with Apple Watch Strap iWatch Women | Soft Lightweight Comfort Durable, Fit Series 12 11 SE 10 9 8 7 6 5 4 3 2 1 Ultra, 42mm 41mm 40mm 38mm, Pink Sand/Rose Gold",
+    "brand": "MNBVCXZ",
+    "image": "https://m.media-amazon.com/images/I/41vlHDmN+aL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B088647SYS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$11.99"
   },
   {
     "asin": "B0BDJ9WMWJ",
@@ -208,20 +208,20 @@
     "price": "$35.99"
   },
   {
-    "asin": "B0DJ1KKGJM",
-    "title": "Tory Burch Women's Eleanor Gold-Tone Stainless Steel Band for Apple Watch® (Model: TBS0103E)",
-    "brand": "Tory Burch",
-    "image": "https://m.media-amazon.com/images/I/31dFJ5UqN0L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DJ1KKGJM?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$240.00"
+    "asin": "B09K4H8HNS",
+    "title": "Rose Gold Cute Luxury Metal Diamond Slim Glitter Apple Watch Band 38mm 40mm 42mm 44mm iwatch se Series 6543,Apple Watch Series 7 45mm Band for Women Bling,Apple Watch se Series 3 38mm Band Womens",
+    "brand": "Musk-MSKR",
+    "image": "https://m.media-amazon.com/images/I/51e3fXxfFmL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B09K4H8HNS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$15.95"
   },
   {
-    "asin": "B0C41KTMWJ",
-    "title": "Anne Klein Adjustable Bracelet for Apple Watch",
-    "brand": "Anne Klein",
-    "image": "https://m.media-amazon.com/images/I/31uAVHVDvWL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0C41KTMWJ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$39.15"
+    "asin": "B098D4GT8J",
+    "title": "Easuny 5 Pack Stretchy Bands Compatible with Apple Watch Bands for Women | Elastic Fabric Nylon Strap for iWatch 38mm 40mm 41mm 42mm 44mm 45mm 46mm SE 3 2 1 Series 12 11 10 9 8 7 6 5 4 Boho Solo Loop",
+    "brand": "Easuny",
+    "image": "https://m.media-amazon.com/images/I/61JTiSPWM8L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B098D4GT8J?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$12.99"
   },
   {
     "asin": "B0B65FHXM2",
@@ -232,12 +232,36 @@
     "price": "$6.68"
   },
   {
+    "asin": "B0DJ1K5S6Y",
+    "title": "Tory Burch Women's Kira Black Leather Band for Apple Watch® (Model: TBS0107E)",
+    "brand": "Tory Burch",
+    "image": "https://m.media-amazon.com/images/I/31-eslU+4rL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DJ1K5S6Y?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$150.00"
+  },
+  {
     "asin": "B0DSQ9GB82",
     "title": "NOMAD Apple Watch Sport Band Rocky Point Magma | 46/49mm Rugged Apple Watch Band with Black Titanium Hardware Adventurous for Men and Women",
     "brand": "NOMAD",
     "image": "https://m.media-amazon.com/images/I/418-kBbBf4L._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0DSQ9GB82?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$62.00"
+  },
+  {
+    "asin": "B0BG49NN55",
+    "title": "JR.DM Slim Leather Band Compatible with Apple Watch Band 38mm 40mm 41mm 42mm 44mm 45mm 46mm 49mm, Genuine Leather Band with Charm, Feminine Design for Iwatch Ultra SE Series 12 11 10 9 8 7 6 5 4 3 2 1",
+    "brand": "JR.DM",
+    "image": "https://m.media-amazon.com/images/I/41Atfe5b4jL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0BG49NN55?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$11.99"
+  },
+  {
+    "asin": "B0B27JX8ZW",
+    "title": "DABAOZA 5 Packs Clear Crystal Neon Bands Compatible Apple Watch 45/44mm | Jelly Neon Series band,TPU strap for Women Men,Shockproof lightweight sport wristband,Fits iWatch Series 9 8 7 6 5 4 3 2 1&SE",
+    "brand": "DABAOZA",
+    "image": "https://m.media-amazon.com/images/I/51wtglJqMPL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0B27JX8ZW?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$22.84"
   },
   {
     "asin": "B0BX7F7FW1",
@@ -248,27 +272,11 @@
     "price": "$80.00"
   },
   {
-    "asin": "B0C38RX8H8",
-    "title": "Stretchy Band Compatible with Apple Watch Bands 38/40/41/42/44/45/46/49mm | Sport Elastic Braided Breathable Watch Band for iWatch Series 12 11 10 9 8 7 6 5 4 3 2SE Ultra Women Men,Fitness, Daily aWer",
-    "brand": "DOBSTFY",
-    "image": "https://m.media-amazon.com/images/I/51-PIhD8oYL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0C38RX8H8?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "asin": "B0CWCWN5R5",
+    "title": "Aegce Silicone Sport Band Compatible with Apple Watch Women Men, Pink Sand | 42mm 40mm 41mm 38mm, Soft Strap Replacement Wristband for iWatch SE Ultra 4 3 2 1 Series 12 11 10 9 8 7 6 5",
+    "brand": "Aegce",
+    "image": "https://m.media-amazon.com/images/I/41NWF9WonqL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0CWCWN5R5?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$6.99"
-  },
-  {
-    "asin": "B0GQVFK4CG",
-    "title": "Apple Watch Band - Sport Band - 40mm - Bright Guava - S/M",
-    "brand": "Apple",
-    "image": "https://m.media-amazon.com/images/I/21g8A43GKaL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0GQVFK4CG?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$49.00"
-  },
-  {
-    "asin": "B0BM8Y5RFF",
-    "title": "Getino Compatible with Apple Watch Bands for Women 40mm 38mm 41mm 42mm | iWatch Series 12 11 10 9 8 7 6 5 4 3 2 1 SE, Soft Silicone Thin Slim Sport Strap, Black, Dark Brown, Starlight, Milk Tea",
-    "brand": "Getino",
-    "image": "https://m.media-amazon.com/images/I/41e2yxutb1L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0BM8Y5RFF?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$8.99"
   }
 ]

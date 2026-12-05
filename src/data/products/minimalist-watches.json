@@ -13,7 +13,7 @@
     "brand": "Fossil",
     "image": "https://m.media-amazon.com/images/I/31F0+6vtkeL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B079DD13WB?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$89.00"
+    "price": "$79.95"
   },
   {
     "asin": "B07DM6SF35",
@@ -29,15 +29,7 @@
     "brand": "Fossil",
     "image": "https://m.media-amazon.com/images/I/41JEcDqxP2L._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B06W2JSJ4H?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$65.73"
-  },
-  {
-    "asin": "B06XMQH34J",
-    "title": "Skagen Men's Signatur Three-Hand Black Stainless Steel and Brown Leather Band Watch (Model: SKW6374)",
-    "brand": "Skagen",
-    "image": "https://m.media-amazon.com/images/I/41n1kotHTlL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B06XMQH34J?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$83.22"
+    "price": "$66.04"
   },
   {
     "asin": "B000GB0G7A",
@@ -46,6 +38,14 @@
     "image": "https://m.media-amazon.com/images/I/41DGyfY0XoL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B000GB0G7A?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$23.96"
+  },
+  {
+    "asin": "B06XMQH34J",
+    "title": "Skagen Men's Signatur Three-Hand Black Stainless Steel and Brown Leather Band Watch (Model: SKW6374)",
+    "brand": "Skagen",
+    "image": "https://m.media-amazon.com/images/I/41n1kotHTlL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B06XMQH34J?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$83.22"
   },
   {
     "asin": "B06ZYXZNXY",
@@ -72,28 +72,20 @@
     "price": "$32.99"
   },
   {
+    "asin": "B07PRJJ7DT",
+    "title": "Fossil Men's Minimalist Quartz Stainless Steel and Brown Leather Three-Hand Watch for Men, 44mm Big Face, Black/Dark Brown",
+    "brand": "Fossil",
+    "image": "https://m.media-amazon.com/images/I/41HyDbBmx0L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07PRJJ7DT?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$100.90"
+  },
+  {
     "asin": "B0FNQMB1YG",
     "title": "Kakabi Watch for Men, Fashion Minimalist Wrist Watch Waterproof Quartz Analog Date with Leather Strap",
     "brand": "Kakabi",
     "image": "https://m.media-amazon.com/images/I/41T9lvHtzkL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0FNQMB1YG?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$9.99"
-  },
-  {
-    "asin": "B0DS8ZB745",
-    "title": "RUYEOOK Unisex Watches Fashion Creative Original Design Watch for Men and Women Unique Wristwatch Easy to Read time (R8653 Black)",
-    "brand": "RUYEOOK",
-    "image": "https://m.media-amazon.com/images/I/41mX3aT5MbL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DS8ZB745?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$9.98"
-  },
-  {
-    "asin": "B0D8XT1877",
-    "title": "CHEETAH Minimalist Waterproof Quartz Watches for Men with Black Case, Leather Strap, Auto Date",
-    "brand": "CHEETAH",
-    "image": "https://m.media-amazon.com/images/I/41WcWyP67HL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0D8XT1877?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$27.99"
   },
   {
     "asin": "B07FFBHM7F",
@@ -104,44 +96,12 @@
     "price": "$46.90"
   },
   {
-    "asin": "B0CGX3SBJF",
-    "title": "HANPOSH Mens Digital Watch Ultra Thin Sports Waterproof Watches for Men | Minimalist Outdoor LED Screen Large Face Wrist Watches for Men with Back Light Alarm Date Stopwatch Soft Silicone Band",
-    "brand": "HANPOSH",
-    "image": "https://m.media-amazon.com/images/I/41XxdHfQ3DL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0CGX3SBJF?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$9.99"
-  },
-  {
     "asin": "B00YTY4ABI",
     "title": "Timex Easy Reader 38mm Watch, Gold-Tone Cream Dial Brown Leather Strap | Full Arabic Numerals with Date Window at 3 O'Clock, 20mm Leather Strap, Mineral Glass Crystal & INDIGLO Backlight",
     "brand": "Timex",
     "image": "https://m.media-amazon.com/images/I/41i1mCPhXaL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B00YTY4ABI?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$48.92"
-  },
-  {
-    "asin": "B0CP8X58JB",
-    "title": "BEN NEVIS Watch, Mens Watch, Minimalist Fashion Simple Wrist Watch Analog Date with Leather Strap",
-    "brand": "BEN NEVIS",
-    "image": "https://m.media-amazon.com/images/I/41kM2LVof5L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0CP8X58JB?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$27.99"
-  },
-  {
-    "asin": "B07MB37YJ8",
-    "title": "Mens Watches Ultra-thin Minimalist Waterproof-Fashion Wrist Watch for Men Unisex Dress with Stainless Steel Mesh Band-Black Hands",
-    "brand": "FIZILI",
-    "image": "https://m.media-amazon.com/images/I/41xWGghsm1L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07MB37YJ8?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$43.87"
-  },
-  {
-    "asin": "B0DWXMP9RX",
-    "title": "Casio MTP-VT04L-7E Men's Minimalistic Black Leather Band White Concave-Shaped Dial 3-Hand Analog Watch",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/41j5YogNN-L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DWXMP9RX?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$58.95"
   },
   {
     "asin": "B0DDWDKRWT",
@@ -152,12 +112,68 @@
     "price": "$31.95"
   },
   {
-    "asin": "B06VV5QB6Q",
-    "title": "Fossil Men's Minimalist Quartz Watch, Stainless Steel Black Three-Hand Watch for Men, Color: Black",
+    "asin": "B0H1K2HBC9",
+    "title": "Fossil Men's Minimalist Three-Hand Stainless Steel Watch",
     "brand": "Fossil",
-    "image": "https://m.media-amazon.com/images/I/316iRuSl7RL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B06VV5QB6Q?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$140.00"
+    "image": "https://m.media-amazon.com/images/I/413KOuCkYUL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0H1K2HBC9?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$72.20"
+  },
+  {
+    "asin": "B0D8XT1877",
+    "title": "CHEETAH Minimalist Waterproof Quartz Watches for Men with Black Case, Leather Strap, Auto Date",
+    "brand": "CHEETAH",
+    "image": "https://m.media-amazon.com/images/I/41WcWyP67HL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0D8XT1877?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$27.99"
+  },
+  {
+    "asin": "B0CP8X58JB",
+    "title": "BEN NEVIS Watch, Mens Watch, Minimalist Fashion Simple Wrist Watch Analog Date with Leather Strap",
+    "brand": "BEN NEVIS",
+    "image": "https://m.media-amazon.com/images/I/41kM2LVof5L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0CP8X58JB?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$27.99"
+  },
+  {
+    "asin": "B0DS8ZB745",
+    "title": "RUYEOOK Unisex Watches Fashion Creative Original Design Watch for Men and Women Unique Wristwatch Easy to Read time (R8653 Black)",
+    "brand": "RUYEOOK",
+    "image": "https://m.media-amazon.com/images/I/41mX3aT5MbL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DS8ZB745?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$9.98"
+  },
+  {
+    "asin": "B07MB37YJ8",
+    "title": "Mens Watches Ultra-thin Minimalist Waterproof-Fashion Wrist Watch for Men Unisex Dress with Stainless Steel Mesh Band-Black Hands",
+    "brand": "FIZILI",
+    "image": "https://m.media-amazon.com/images/I/41xWGghsm1L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07MB37YJ8?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$43.87"
+  },
+  {
+    "asin": "B0CGX3SBJF",
+    "title": "HANPOSH Mens Digital Watch Ultra Thin Sports Waterproof Watches for Men | Minimalist Outdoor LED Screen Large Face Wrist Watches for Men with Back Light Alarm Date Stopwatch Soft Silicone Band",
+    "brand": "HANPOSH",
+    "image": "https://m.media-amazon.com/images/I/41XxdHfQ3DL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0CGX3SBJF?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$9.99"
+  },
+  {
+    "asin": "B0DWXMP9RX",
+    "title": "Casio MTP-VT04L-7E Men's Minimalistic Black Leather Band White Concave-Shaped Dial 3-Hand Analog Watch",
+    "brand": "Casio",
+    "image": "https://m.media-amazon.com/images/I/41j5YogNN-L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DWXMP9RX?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$58.95"
+  },
+  {
+    "asin": "B0CZHFSHTV",
+    "title": "L LAVAREDO Watch for Men, Extremely Thin Mens Watches Minimalist Analog Men's Leather Wrist Watches with Time/Date, Birthday Gift for Men Boyfriend",
+    "brand": "L LAVAREDO",
+    "image": "https://m.media-amazon.com/images/I/41kM2LVof5L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0CZHFSHTV?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$27.99"
   },
   {
     "asin": "B0CLJLK117",
@@ -168,30 +184,6 @@
     "price": "$9.99"
   },
   {
-    "asin": "B0F83X1YH4",
-    "title": "CRRJU Men’s Luxury Fashion Minimalist Waterproof Quartz Wristwatches, Casual Chic Unisex Black Watches for Men with Silicone Band",
-    "brand": "CRRJU",
-    "image": "https://m.media-amazon.com/images/I/31xuff+DC9L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0F83X1YH4?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$38.98"
-  },
-  {
-    "asin": "B0DGQFNL2J",
-    "title": "BUREI Men Wrist Watches Fashion Minimalist Analog Quartz Waterproof Watches for Men (White Silver/Black)",
-    "brand": "BUREI",
-    "image": "https://m.media-amazon.com/images/I/31Z3JY64ccL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DGQFNL2J?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$15.99"
-  },
-  {
-    "asin": "B0FNZYFFWP",
-    "title": "Gosasa Minimalist Unisex Quartz Watch – 1.57\" Dial, Genuine Leather Strap, Ultra-Thin 0.31\", 30M Waterproof Simple Analog Wristwatch for Men and Women (Black White Brown)",
-    "brand": "Gosasa",
-    "image": "https://m.media-amazon.com/images/I/314afAUfRRL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0FNZYFFWP?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$21.99"
-  },
-  {
     "asin": "B01BM7J3HU",
     "title": "Casio MW240 Series | Watches for Men | Analog Quartz Watch | 50M WR | Large Resin Case | Resin Glass | Resin Band | Large Arabic Numerals | Analog Watch | Easy to Read Display | 3 Year Battery",
     "brand": "Casio",
@@ -200,12 +192,28 @@
     "price": "$34.21"
   },
   {
+    "asin": "B0F83X1YH4",
+    "title": "CRRJU Men’s Luxury Fashion Minimalist Waterproof Quartz Wristwatches, Casual Chic Unisex Black Watches for Men with Silicone Band",
+    "brand": "CRRJU",
+    "image": "https://m.media-amazon.com/images/I/31xuff+DC9L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0F83X1YH4?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$38.98"
+  },
+  {
     "asin": "B0C5463H5G",
     "title": "COSSINIGE Mens Digital Waterproof Military Wrist Watches for Men Black Work | Mens Digital Waterproof Military Watch for Men Black Dive Tactical Sports Minimalist Ultra-Thin Wrist Watch",
     "brand": "COSSINIGE",
     "image": "https://m.media-amazon.com/images/I/41wJ7jy9dSL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0C5463H5G?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$25.79"
+    "price": "$25.99"
+  },
+  {
+    "asin": "B0FNZYFFWP",
+    "title": "Gosasa Minimalist Unisex Quartz Watch – 1.57\" Dial, Genuine Leather Strap, Ultra-Thin 0.31\", 30M Waterproof Simple Analog Wristwatch for Men and Women (Black White Brown)",
+    "brand": "Gosasa",
+    "image": "https://m.media-amazon.com/images/I/314afAUfRRL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0FNZYFFWP?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$21.99"
   },
   {
     "asin": "B07BHKZ1N3",
@@ -224,20 +232,12 @@
     "price": "$148.00"
   },
   {
-    "asin": "B0HHX5YXTS",
-    "title": "Black Luxury Waterproof Work Dress Wrist Digital Watches for Men Sport Dive | Ultra-thin Metal Case Easy-To-Use Stopwatch LED Backlight",
-    "brand": "MONDISOLT",
-    "image": "https://m.media-amazon.com/images/I/41P2qIxvcKL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0HHX5YXTS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$22.99"
-  },
-  {
-    "asin": "B07Y8CMD9R",
-    "title": "Mens Watches Ultra-Thin Minimalist Waterproof-Fashion Wrist Watch for Men Unisex Dress with Leather Band-Black Hands （Brown Leather）",
-    "brand": "FIZILI",
-    "image": "https://m.media-amazon.com/images/I/31Xrdrxm+9L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B07Y8CMD9R?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$41.23"
+    "asin": "B0DGQFNL2J",
+    "title": "BUREI Men Wrist Watches Fashion Minimalist Analog Quartz Waterproof Watches for Men (White Silver/Black)",
+    "brand": "BUREI",
+    "image": "https://m.media-amazon.com/images/I/31Z3JY64ccL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0DGQFNL2J?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$15.99"
   },
   {
     "asin": "B07BFMP445",
@@ -248,6 +248,30 @@
     "price": "$56.00"
   },
   {
+    "asin": "B0B4V76LFG",
+    "title": "GOLDEN HOUR Ultra-Thin Minimalist Sports Waterproof Digital Watches Men with Wide-Angle Display Rubber Strap Wrist Watch for Men Women in Black",
+    "brand": "GOLDEN HOUR",
+    "image": "https://m.media-amazon.com/images/I/41xR2QrwxkL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0B4V76LFG?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$17.99"
+  },
+  {
+    "asin": "B07Y8CMD9R",
+    "title": "Mens Watches Ultra-Thin Minimalist Waterproof-Fashion Wrist Watch for Men Unisex Dress with Leather Band-Black Hands （Brown Leather）",
+    "brand": "FIZILI",
+    "image": "https://m.media-amazon.com/images/I/31Xrdrxm+9L._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B07Y8CMD9R?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$41.23"
+  },
+  {
+    "asin": "B0HHX5YXTS",
+    "title": "Black Luxury Waterproof Work Dress Wrist Digital Watches for Men Sport Dive | Ultra-thin Metal Case Easy-To-Use Stopwatch LED Backlight",
+    "brand": "MONDISOLT",
+    "image": "https://m.media-amazon.com/images/I/41P2qIxvcKL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0HHX5YXTS?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$22.99"
+  },
+  {
     "asin": "B0FM77MBHZ",
     "title": "PINDOWS Small Analog Watches for Women, Ladies, Minimalist Leather Band | 8 millimeters case, fits 6.0-8.3 inch wrists, full luminous dial, large clear Arabic numerals, reliable quartz movement",
     "brand": "PINDOWS",
@@ -256,20 +280,20 @@
     "price": "$21.98"
   },
   {
-    "asin": "B0D14BJ649",
-    "title": "CHEETAH Minimalist Waterproof Quartz Watches for Men with Leather Strap in Black, Auto Date",
-    "brand": "CHEETAH",
-    "image": "https://m.media-amazon.com/images/I/31aOIpfsVqL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0D14BJ649?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$27.99"
+    "asin": "B0H6V2GRHZ",
+    "title": "SZJhongfeng Men's 3-Hand Analog Quartz Minimalist Watch,White Dial,Leather Strap,Wrist Watches for Men.",
+    "brand": "SZJhongfeng",
+    "image": "https://m.media-amazon.com/images/I/41EMgiy8MqL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B0H6V2GRHZ?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$7.99"
   },
   {
-    "asin": "B0H1K2HBC9",
-    "title": "Fossil Men's Minimalist Three-Hand Stainless Steel Watch",
-    "brand": "Fossil",
-    "image": "https://m.media-amazon.com/images/I/413KOuCkYUL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0H1K2HBC9?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$72.19"
+    "asin": "B08HLW1SHD",
+    "title": "FIZILI Mens Watches Ultra-Thin Minimalist Waterproof-Fashion Wrist Watch for Men Unisex Dress with Stainless Steel Band-Black Hands",
+    "brand": "FIZILI",
+    "image": "https://m.media-amazon.com/images/I/31UIKqbylwL._SL500_.jpg",
+    "url": "https://www.amazon.com/dp/B08HLW1SHD?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
+    "price": "$51.52"
   },
   {
     "asin": "B0FK5CXG1P",
@@ -278,29 +302,5 @@
     "image": "https://m.media-amazon.com/images/I/41YYnN528tL._SL500_.jpg",
     "url": "https://www.amazon.com/dp/B0FK5CXG1P?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
     "price": "$9.99"
-  },
-  {
-    "asin": "B0DHTRDLFH",
-    "title": "LN LENQIN Mens Watches Waterproof Stainless Steel Watch for Men | Analog Quartz Watch for Men Fashion Business Designer Mens Wristwatch with Date Luminous",
-    "brand": "LN LENQIN",
-    "image": "https://m.media-amazon.com/images/I/41CS8AqByiL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0DHTRDLFH?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$9.99"
-  },
-  {
-    "asin": "B0CZHFSHTV",
-    "title": "L LAVAREDO Watch for Men, Extremely Thin Mens Watches Minimalist Analog Men's Leather Wrist Watches with Time/Date, Birthday Gift for Men Boyfriend",
-    "brand": "L LAVAREDO",
-    "image": "https://m.media-amazon.com/images/I/41kM2LVof5L._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B0CZHFSHTV?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$27.99"
-  },
-  {
-    "asin": "B08C3G19KG",
-    "title": "Casio MTP-VT01GL-3B Men's Minimalistic Gold Tone Green Leather Band Green Dial 3-Hand Analog Watch",
-    "brand": "Casio",
-    "image": "https://m.media-amazon.com/images/I/41+LvPQ7PgL._SL500_.jpg",
-    "url": "https://www.amazon.com/dp/B08C3G19KG?tag=10bestwatch-20&linkCode=osi&th=1&psc=1",
-    "price": "$51.95"
   }
 ]
